@@ -75,7 +75,7 @@ Thanks very much! I really appreciate you reading my work. If you enjoyed it and
 
 **_Targets_**
 <!-- optional link to [[project note]] or published content. -->
-- used_in::
+- used_by::
 
 **_Template Help_**
 <!-- link to external help pages on GitHub. -->

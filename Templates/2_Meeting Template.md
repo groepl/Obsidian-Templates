@@ -75,7 +75,7 @@ template_version: "1.35"
 
 **_Targets_**
 <!-- optional link to [[project note]] or published content. -->
-- used_in::
+- used_by::
 
 **_Template Help_**
 <!-- link to external help pages on GitHub. -->

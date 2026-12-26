@@ -6,12 +6,17 @@ tags:
 lead:
 author:
 year:
+rating:
 visual: "![[image.jpg]]"
 created: {{DATE:YYYY-MM-DD, HH:mm}}
 modified: {{DATE:YYYY-MM-DD, HH:mm}}
 template_type: Quote
-template_version: "1.24"
+template_version: "1.25"
 ---
+<!-- 
+rating: ⭐️⭐️⭐️    // 1 to 3 stars
+*** See "Template Help" below for using properties ***
+-->
 
 # {{Title}}
 
@@ -45,7 +50,7 @@ template_version: "1.24"
 
 **_Targets_**
 <!-- optional link to [[project note]] or published content. -->
-- used_in::
+- used_by::
 
 **_Template Help_**
 <!-- link to external help pages on GitHub. -->

@@ -29,7 +29,7 @@ status: undefined
 created: {{DATE:YYYY-MM-DD, HH:mm}}
 modified: {{DATE:YYYY-MM-DD, HH:mm}}
 template_type: Book
-template_version: "1.28"
+template_version: "1.29"
 ---
 <!-- 
 rating: ⭐️⭐️⭐️    // 1 to 3 stars
@@ -85,6 +85,7 @@ by [[{{author}}]]
 **_Context_**
 <!-- the scene at capture — see Subjective Context Principle. Optional but preferred. -->
 - scene:: 
+- context:: 
 
 **_Terms_**
 <!-- optional link to [[literature note]] with term & definition. -->
@@ -92,7 +93,7 @@ by [[{{author}}]]
 
 **_Targets_**
 <!-- optional link to [[project note]] or published content. -->
-- used_in::
+- used_by::
 
 **_Template Help_**
 <!-- link to external help pages on GitHub. -->
